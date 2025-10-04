@@ -1,0 +1,19 @@
+<resources>
+    <!-- Azul corporativo -->
+    <color name="colorPrimary">#107ACC</color>
+    <color name="colorPrimaryDark">#0D5EA0</color>
+    <color name="colorAccent">#107ACC</color>
+
+    <!-- Fondos -->
+    <color name="colorBackground">#F8F9FA</color> <!-- gris clarito tipo Airbnb -->
+
+    <!-- Texto -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+
+    <!-- Colores antiguos que daban error, ahora apuntan a azul corporativo -->
+    <color name="purple_500">#107ACC</color>
+    <color name="teal_700">#0D5EA0</color>
+    <color name="black">#000000</color>
+
+</resources>

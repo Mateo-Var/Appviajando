@@ -1,0 +1,22 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutBandeja"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F9FA">
+
+    <TextView
+        android:id="@+id/txtTituloChats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chats"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:paddingTop="18dp"
+        android:paddingBottom="16dp"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:textColor="#22356B"/>
+
+    <!-- Aquí tu listado de chats, RecyclerView, ScrollView, etc -->
+</LinearLayout>
